@@ -523,6 +523,50 @@ export const myProjects = [
         path: "/assets/logos/tailwindcss.svg",
       },
     ],
+  },
+  {
+    id: 16,
+    title: "WireHook AI: Automated Network Packet Forensics & Spear-Phishing Correlation Platform",
+    description:
+      "Built WireHook AI, an end-to-end SOC triage workbench that correlates raw network packet captures (.pcap/.pcapng) with spear-phishing email forensics and automated threat intelligence. Packet Forensics: Dissects PCAP traffic via Scapy & PyShark/TShark to map protocols, extract TLS SNIs, and detect SYN port scans, C2 beaconing, and DNS tunneling. Phishing & URL Sandbox: Parses RFC-822 headers to trace SMTP relay hops, flag spoofing, verify SPF/DKIM/DMARC, trace redirect chains, and check WHOIS age & X.509 SSL certs.",
+    subDescription: [
+      "Threat Intel & Correlation: Enriches IPs, domains, and URLs in parallel via VirusTotal v3 & AbuseIPDB v2, auto-flagging overlaps between email hooks and network traffic. AI Executive Briefs: Uses Google Gemini LLM to synthesize SOC incident reports with copy-paste iptables & Cisco ACL block rules, exportable to JSON and PDF.",
+    ],
+    href: "https://github.com/leavingnadir/wirehook-ai.git",
+    logo: "",
+    image: "/assets/projects/WireHook.PNG",
+    tags: [
+      {
+        id: 1,
+        name: "Python",
+        path: "/assets/logos/Python.svg",
+      },
+      {
+        id: 2,
+        name: "Scapy",
+        path: "/assets/logos/scapy.png",
+      },
+      {
+        id: 3,
+        name: "Docker",
+        path: "/assets/logos/Docker.svg",
+      },
+      {
+        id: 4,
+        name: "React",
+        path: "/assets/logos/react.svg",
+      },
+      {
+        id: 5,
+        name: "Google Gemini",
+        path: "/assets/logos/google-gemini.svg",
+      },
+      {
+        id: 6,
+        name: "JavaScript",
+        path: "/assets/logos/javascript.svg",
+      },
+    ],
   }
 ];
 
@@ -864,6 +908,8 @@ export const certifications = [
   { img: "./assets/certifications/ezgif-2-f45f608060.png", name : "Network Defense Essentials" },
   { img: "./assets/certifications/Fortinet NSE 1 Certified in Cybersecurity.png", name : "Fortinet NSE 1 Certified in Cybersecurity" },
   { img: "./assets/certifications/Fortinet Cybersecurity and Cloud Fundamentals 1.0.png", name : "Fortinet Cybersecurity and Cloud Fundamentals 1.0" },
+  { img: "./assets/certifications/Fortinet NSE 2 Certified in Cybersecurity.png", name : "Fortinet NSE 2 Certified in Cybersecurity" },
+  { img: "./assets/certifications/Fortinet Introduction to the Next Generation Firewall 1.0.png", name : "Fortinet Introduction to the Next Generation Firewall 1.0" },
   { img: "./assets/certifications/cyberops-associate.png", name : "Cisco CyberOps Associate" },
   { img: "./assets/certifications/I2CS_1.png", name : "Introduction to Cybersecurity" },
   { img: "./assets/certifications/networking-basics.png", name : "Networking Basics" },
