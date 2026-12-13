@@ -6,7 +6,6 @@ const COUNTRIES = [
   { code: "de", name: "Germany" },
   { code: "lk", name: "Sri Lanka" },
   { code: "au", name: "Australia" },
-  { code: "pl", name: "Poland" },
 ];
 
 export default function StatsSection() {
@@ -79,7 +78,7 @@ export default function StatsSection() {
                 className="text-4xl sm:text-5xl font-bold text-white group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-white group-hover:to-neon tracking-tight leading-none mb-3 transition-all"
                 style={{ fontFamily: "PPSupplyMono" }}
               >
-                25+
+                20+
               </span>
 
               <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-neutral-400 group-hover:text-neutral-200 transition-colors">
@@ -99,7 +98,7 @@ export default function StatsSection() {
                 className="text-4xl sm:text-5xl font-bold text-white group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-white group-hover:to-neon tracking-tight leading-none mb-3 transition-all"
                 style={{ fontFamily: "PPSupplyMono" }}
               >
-                19+
+                14+
               </span>
 
               <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-neutral-400 group-hover:text-neutral-200 transition-colors">
@@ -119,7 +118,7 @@ export default function StatsSection() {
                 className="text-4xl sm:text-5xl font-bold text-white group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-white group-hover:to-neon tracking-tight leading-none mb-3 transition-all"
                 style={{ fontFamily: "PPSupplyMono" }}
               >
-                5
+                4
               </span>
 
               <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-neutral-400 group-hover:text-neutral-200 transition-colors">
