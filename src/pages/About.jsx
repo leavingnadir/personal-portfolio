@@ -4,13 +4,10 @@ import { useRef, useState } from 'react';
 import {
   FaLinkedin,
   FaGithub,
-  FaInstagram,
   FaFacebook,
-  FaDiscord,
-  FaSteam,
-  FaXbox
+  FaDiscord
 } from "react-icons/fa";
-import { SiBehance, SiMedium, SiEpicgames } from "react-icons/si";
+import { SiBehance } from "react-icons/si";
 import { motion, useMotionValue, useSpring } from 'motion/react';
 import { gallery } from "../constants";
 
@@ -176,7 +173,7 @@ const About = () => {
             <p>
               I’m exploring modern IT fields including Quantum computing, Blockchain, and Web3.0. Alongside academics, I work as a freelance developer and previously contributed as a web developer at Chasm Clothing and Video Editor at ZoomOut. I’m also the <span className="font-mono font-semibold text-neon">founder</span> of{" "}
               <a
-                href="https://leaving-nadir-llp.vercel.app/"
+                href="https://leaving-nadir.vercel.app/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-mono text-violet hover:text-neon underline transition-colors"
