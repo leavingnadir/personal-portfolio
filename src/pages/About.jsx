@@ -176,7 +176,7 @@ const About = () => {
             <p>
               I’m exploring modern IT fields including Quantum computing, Blockchain, and Web3.0. Alongside academics, I work as a freelance developer and previously contributed as a web developer at Chasm Clothing and Video Editor at ZoomOut. I’m also the <span className="font-mono font-semibold text-neon">founder</span> of{" "}
               <a
-                href="https://www.linkedin.com/company/leaving-nadir/"
+                href="https://leaving-nadir-llp.vercel.app/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-mono text-violet hover:text-neon underline transition-colors"
@@ -206,13 +206,8 @@ const About = () => {
             { name: "LinkedIn", icon: <FaLinkedin />, url: "https://www.linkedin.com/in/hirusha-ranaweera-480a91365/" },
             { name: "GitHub", icon: <FaGithub />, url: "https://github.com/leavingnadir" },
             { name: "Behance", icon: <SiBehance />, url: "https://www.behance.net/hirusharanaweera" },
-            { name: "Medium", icon: <SiMedium />, url: "https://medium.com/@leavingnadir.inc" },
-            { name: "Instagram", icon: <FaInstagram />, url: "https://www.instagram.com/hiruwa_xx/" },
             { name: "Facebook", icon: <FaFacebook />, url: "https://www.facebook.com/profile.php?id=100091334018086" },
             { name: "Discord", icon: <FaDiscord />, url: "https://discord.com/users/ultima" },
-            { name: "Steam", icon: <FaSteam />, url: "https://steamcommunity.com/id/ultimasl/" },
-            { name: "Epic Games", icon: <SiEpicgames />, url: "https://www.epicgames.com/id/ultimasl" },
-            { name: "Xbox", icon: <FaXbox />, url: "https://account.xbox.com/en-us/Profile?gamertag=ultima" }
           ].map((social, index) => (
             <a
               key={index}
