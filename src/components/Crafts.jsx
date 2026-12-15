@@ -7,6 +7,7 @@ export default function Crafts() {
   const [selectedImage, setSelectedImage] = useState(null);
 
   const projects = [
+    /*
     {
       id: "proj-01",
       title: "Chasm Clothing Branding Posters",
@@ -17,15 +18,15 @@ export default function Crafts() {
         "/assets/crafts/04.jpg",
         "/assets/crafts/11.jpg",
       ],
-    },
+    },*/
     {
-      id: "proj-02",
+      id: "proj-01",
       title: "Kingswood College Society Posters",
       description: "Dynamic event announcements, and creative social media collateral designed for various school societies.",
       images: [
         "/assets/crafts/01.jpg",
         "/assets/crafts/02.jpg",
-        "/assets/crafts/03.jpg",
+        "/assets/crafts/16.jpg",
         "/assets/crafts/09.jpg",
       ],
     },
@@ -39,7 +40,7 @@ export default function Crafts() {
         "/assets/crafts/14.jpg",
         "/assets/crafts/17.jpg",
       ],
-    },
+    },/*
     {
       id: "proj-04",
       title: "Exhibition & Editorial Visuals",
@@ -50,7 +51,7 @@ export default function Crafts() {
         "/assets/crafts/13.jpg",
         "/assets/crafts/16.jpg",
       ],
-    },
+    },*/
   ];
 
   return (

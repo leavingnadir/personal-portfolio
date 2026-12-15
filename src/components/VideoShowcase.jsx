@@ -5,6 +5,7 @@ import { FiPlay, FiYoutube, FiExternalLink, FiFilm, FiLayers, FiArrowRight } fro
 
 export default function VideoShowcase() {
   const videos = [
+    /*
     {
       id: "vid-01",
       title: "SICK - Short Movie",
@@ -12,7 +13,7 @@ export default function VideoShowcase() {
       youtubeId: "uqmLHCTATSQ",
       duration: "10:45",
       category: "STORYTELLING",
-    },
+    },*/
     {
       id: "vid-02",
       title: "Stellar Night'23 Introduction Video",
@@ -28,7 +29,7 @@ export default function VideoShowcase() {
       youtubeId: "NUCoPz0q3ZU",
       duration: "02:29",
       category: "MOTION TRAILER DESIGN",
-    },
+    },/*
     {
       id: "vid-04",
       title: "REGION OF EXOTICA '25 - Introduction Video",
@@ -44,7 +45,7 @@ export default function VideoShowcase() {
       youtubeId: "-2_cSL94sfQ",
       duration: "06:56",
       category: "STORYTELLING",
-    },
+    },*/
     {
       id: "vid-06",
       title: "REGION OF EXOTICA '24 - LIVE BROADCAST",
